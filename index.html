@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voltari — Брифинг для дизайнера</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    max-width: 880px;
+    margin: 40px auto;
+    padding: 0 32px 80px;
+    color: #1a1a1f;
+    line-height: 1.6;
+    font-size: 15px;
+}
+h1 { font-size: 28px; margin: 32px 0 16px; padding-bottom: 8px; border-bottom: 2px solid #6C6CFF; color: #07071A; }
+h2 { font-size: 22px; margin: 32px 0 12px; padding-bottom: 6px; border-bottom: 1px solid #E0E0E8; color: #11112E; }
+h3 { font-size: 18px; margin: 24px 0 10px; color: #1A1A3D; }
+h4 { font-size: 15px; margin: 16px 0 8px; color: #232352; }
+p { margin: 0 0 12px; }
+ul, ol { margin: 0 0 16px; padding-left: 28px; }
+li { margin: 4px 0; }
+strong { color: #07071A; }
+em { color: #4A4A60; }
+hr { border: none; border-top: 1px solid #E0E0E8; margin: 32px 0; }
+blockquote {
+    margin: 12px 0;
+    padding: 8px 16px;
+    border-left: 3px solid #6C6CFF;
+    background: #F5F5FA;
+    color: #4A4A60;
+    font-style: italic;
+}
+code {
+    background: #F0F0F4;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-family: "JetBrains Mono", Consolas, "Courier New", monospace;
+    font-size: 13px;
+    color: #07071A;
+}
+pre {
+    background: #07071A;
+    color: #F5F5FA;
+    padding: 14px 18px;
+    border-radius: 6px;
+    overflow-x: auto;
+    font-size: 12px;
+    font-family: "JetBrains Mono", Consolas, "Courier New", monospace;
+}
+pre code { background: none; padding: 0; color: inherit; }
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 12px 0;
+    font-size: 13px;
+}
+th, td {
+    border: 1px solid #D0D0D8;
+    padding: 8px 12px;
+    text-align: left;
+    vertical-align: top;
+}
+th { background: #F0F0F4; font-weight: 600; color: #07071A; }
+tr:nth-child(even) td { background: #FAFAFC; }
+a { color: #5454FF; text-decoration: none; }
+a:hover { text-decoration: underline; }
+@media print {
+    body { max-width: 100%; margin: 0; padding: 16px 24px; font-size: 11pt; }
+    h1, h2 { page-break-after: avoid; }
+    table, pre, blockquote { page-break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<h1 id="voltari">Брифинг — Voltari</h1>
+<p><strong>Дата:</strong> 2026-04-30<br />
+<strong>Бренд:</strong> Voltari (<code>voltari.ru</code>)</p>
+<hr />
+<blockquote>
+<p><strong>⚠️ Важно про этот бриф.</strong></p>
+<p>Разделы 1–3 (продукт, аудитория, цели сайта) — это <strong>факты</strong> о нашем продукте и бизнесе. Тут менять нечего, это база.</p>
+<p>Раздел 4 (дизайн) — это <strong>наши пожелания и направление, не техническое задание</strong>. Мы — не дизайнеры. Цвета, стиль, примеры сайтов, слова — это наш вкус и интуиция о том, как должен выглядеть продукт. <strong>Финальное творческое решение — за вами.</strong></p>
+<p>Если ваш профессиональный опыт говорит, что какие-то наши предпочтения не работают для нашей целевой аудитории или противоречат UX-принципам — <strong>отойдите от них и предложите своё</strong> с обоснованием. Мы готовы услышать «нет, давайте по-другому».</p>
+<p>Что <strong>точно нельзя</strong> трогать без согласования: бренд (Voltari), юр-формулировки (раздел 4.5 — все тексты прошли юр-фильтр под 152-ФЗ + 38-ФЗ), запрещённые формулировки (никаких «единственный», «100%», «гарантия»; никаких упоминаний конкурентов по торговым маркам).</p>
+</blockquote>
+<hr />
+<h2 id="1">Раздел 1 — Продукт</h2>
+<h3 id="11">1.1 Какие функции должен выполнять сайт, в чём его задача</h3>
+<p>Сайт — <strong>SaaS-сервис</strong> (использовать на постоянной основе), не магазин:</p>
+<ul>
+<li><strong>Лендинг</strong> — рассказать о продукте и привести к регистрации</li>
+<li><strong>Регистрация / вход / восстановление пароля</strong></li>
+<li><strong>Личный кабинет</strong> — создание API-ключей, пополнение баланса, статистика использования, скачивание закрывающих документов (чек / акт / УПД), подключение Telegram-бота, настройки тарифа</li>
+</ul>
+<p>Главная задача: <strong>превратить посетителя в платящего клиента</strong> и удержать его (через удобство просмотра баланса, расходов, документов).</p>
+<h3 id="12">1.2 Краткое описание продукта (суть)</h3>
+<p><strong>Voltari — легальный API ко всем популярным AI-моделям для бизнеса РФ.</strong> Один ключ → 12 моделей (GPT, Claude, Gemini, YandexGPT, GigaChat, DeepSeek). Оплата в рублях через ЮKassa, чек / акт / договор автоматом, защита персональных данных по 152-ФЗ.</p>
+<p>Заменяет одновременно: серые прокси (у которых нет легальных документов) и прямой доступ к OpenAI (юридически рискованный для юрлиц РФ).</p>
+<h3 id="13">1.3 Преимущества продукта на рынке</h3>
+<h4 id="_1">На российском рынке (СНГ):</h4>
+<ul>
+<li><strong>Единственный AI gateway в РФ с автоматическим PII-маскингом + пакетом 152-ФЗ-документов из коробки.</strong> Имена, телефоны, паспорта клиентов автоматически заменяются на заглушки до отправки в OpenAI.</li>
+<li><strong>Прозрачная наценка +15%</strong> к цене провайдера (у серых прокси — 200–660%, в 3–7 раз дороже).</li>
+<li><strong>Закрывающие документы автоматически</strong> для всех тарифов (чек самозанятого / оферта + акт / договор + УПД).</li>
+<li><strong>Smart routing</strong> — единственный в РФ. Автовыбор дешёвой модели для простых задач, мощной — для сложных. Экономия 40–50% на токенах.</li>
+<li><strong>Failover за &lt;2 секунды</strong> — если OpenAI упал, переключаемся на Claude или Yandex.</li>
+<li><strong>Легальная альтернатива</strong> для юрлиц с обработкой ПДн (серые прокси им использовать нельзя по 152-ФЗ).</li>
+</ul>
+<h4 id="_2">На зарубежном рынке:</h4>
+<p>Глобальные конкуренты (OpenRouter, Together AI, Portkey, Helicone) <strong>недоступны для россиян легально</strong> — санкции, карты не работают, нет рублей, нет российской юрисдикции. Voltari — это «OpenRouter для России».</p>
+<p>По сравнению с OpenRouter: меньше моделей в каталоге (12 vs 200+), но принимаем рубли через ЮKassa, даём закрывающие документы, соответствуем 152-ФЗ, делаем PII-маскинг.</p>
+<h3 id="14">1.4 Ассортимент</h3>
+<p><strong>На сайте сейчас:</strong></p>
+<ol>
+<li><strong>API gateway</strong> — основной продукт</li>
+<li><strong>5 тарифов:</strong><br />
+   - PAYG (0 ₽/мес, оплата по факту) — для одиночек<br />
+   - Pro Features (1 990 ₽/мес) — для команд 2–5<br />
+   - <strong>Pro Privacy (2 790 ₽/мес)</strong> — Pro + PII-маскинг для 152-ФЗ<br />
+   - Team (от 5 990 ₽/мес) — командная подписка<br />
+   - Business / Business+ (от 19 990 ₽/мес) — SLA, on-prem, индивидуальный договор</li>
+<li><strong>Telegram-бот</strong> <code>@VoltariBot</code> — уведомления о балансе, использовании, ошибках</li>
+<li><strong>Comply Pack</strong> — генерация бух-документов (акт / УПД / счёт за период) в личном кабинете</li>
+</ol>
+<p><strong>Будущее (V2–V3):</strong> Voice API, Embeddings API, SSO/SAML, Voltari Edge (self-hosted Docker), интеграции с n8n / Zapier / Битрикс24.</p>
+<hr />
+<h2 id="2">Раздел 2 — Целевая аудитория</h2>
+<h3 id="21">2.1 Кто клиент (на кого больше направлено)</h3>
+<p><strong>B2B сегмент</strong> — юридические лица и ИП. Не B2C, не конечные потребители.</p>
+<p>4 ключевых сегмента:</p>
+<table>
+<thead>
+<tr>
+<th>Сегмент</th>
+<th>Кто</th>
+<th>Что нужно</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P1 — Разработчик-одиночка</td>
+<td>Solo разработчик, фрилансер</td>
+<td>Простой API, чек самозанятого, рубли, недорого</td>
+</tr>
+<tr>
+<td>P2 — Тимлид (команда 2–5)</td>
+<td>Технический лидер маленькой команды</td>
+<td>Командные ключи, лимиты, аналитика, оферта</td>
+</tr>
+<tr>
+<td>P3 — Founder микро-SaaS</td>
+<td>Основатель стартапа на 5–15 человек</td>
+<td>SLA, договор + акт, поддержка</td>
+</tr>
+<tr>
+<td>P4 — CTO среднего бизнеса</td>
+<td>Технический директор компании на 50+ чел</td>
+<td>Индивидуальный договор, on-prem, 152-ФЗ-полный пакет</td>
+</tr>
+</tbody>
+</table>
+<p>Все 4 сегмента — <strong>РФ-юрисдикция</strong>, нужны легальные платежи в рублях и доступ к западным AI-моделям одновременно.</p>
+<h3 id="22">2.2 Какие потребности клиентов закрываем</h3>
+<ol>
+<li><strong>Юридический риск 152-ФЗ.</strong> Юрлицо использует ChatGPT напрямую = потенциальное нарушение, штраф от 60 тыс. до 18 млн ₽. Voltari снимает этот риск через PII-маскинг + локализацию ПДн в РФ + правильно оформленные документы.</li>
+<li><strong>Документы для бухгалтерии.</strong> OpenAI / Anthropic / Google не выдают чеки и акты по российскому законодательству. Бухгалтерия не принимает их к учёту.</li>
+<li><strong>Доступ к лучшим моделям.</strong> Прямой доступ к OpenAI / Anthropic для россиян юридически рискованный + проблемы с оплатой.</li>
+<li><strong>Экономия на токенах.</strong> Smart routing выбирает дешёвую модель когда задача простая.</li>
+<li><strong>Надёжность.</strong> Один провайдер падает — Voltari автоматически переключается на другого.</li>
+</ol>
+<hr />
+<h2 id="3">Раздел 3 — Основные вопросы</h2>
+<h3 id="31">3.1 Зачем создание сайта</h3>
+<p>В порядке приоритета:</p>
+<ol>
+<li><strong>Привлечь клиентов и привести к регистрации</strong> (главное, sales-конверсия)</li>
+<li><strong>Рассказать о продукте и объяснить ценность</strong> (educational layer)</li>
+<li><strong>Удержать клиентов</strong> через личный кабинет (баланс / документы / удобство)</li>
+<li><strong>Поиск партнёров</strong> — отдельная задача (через cold-outreach, не через сам сайт)</li>
+<li><strong>Масштабирование</strong> — позже через SEO-страницы, Habr-статьи, /docs</li>
+</ol>
+<p><strong>Не цели сайта:</strong> учить пользоваться (это <code>/docs</code> отдельно), поддержка существующих клиентов (через TG / email), контент-маркетинг как самоцель.</p>
+<h3 id="32">3.2 Ссылки на сайты конкурентов</h3>
+<h4 id="_3">Прямые конкуренты в РФ (серые прокси):</h4>
+<ul>
+<li><a href="https://proxyapi.ru">proxyapi.ru</a> — бедный шаблонный дизайн 2015 года</li>
+<li><a href="https://vsegpt.ru">vsegpt.ru</a> — чуть лучше, но всё равно «технарь делал»</li>
+<li><a href="https://gptunnel.ru">gptunnel.ru</a> — самый прокачанный из серых, 2 млн пользователей, тёмная тема, карточки</li>
+<li><a href="https://aitunnel.ru">aitunnel.ru</a> — менее раскрученный</li>
+</ul>
+<h4 id="_4">Российские облачные платформы (косвенные):</h4>
+<ul>
+<li><a href="https://yandex.cloud/services/foundation-models">yandex.cloud/services/foundation-models</a> — Yandex AI Studio</li>
+<li><a href="https://developers.sber.ru/portal/products/gigachat-api">developers.sber.ru/portal/products/gigachat-api</a> — GigaChat от Сбера</li>
+</ul>
+<h4 id="_5">Глобальные конкуренты (для вдохновения, не работают в РФ):</h4>
+<ul>
+<li><a href="https://openrouter.ai">openrouter.ai</a> — глобальный gateway-эталон</li>
+<li><a href="https://together.ai">together.ai</a></li>
+<li><a href="https://portkey.ai">portkey.ai</a> — gateway для enterprise</li>
+<li><a href="https://helicone.ai">helicone.ai</a> — observability для AI</li>
+</ul>
+<h4 id="-">Сайты-эталоны по визуальному уровню («хочется как у них»):</h4>
+<ul>
+<li><a href="https://linear.app">linear.app</a> — премиум разработческий тул</li>
+<li><a href="https://vercel.com">vercel.com</a></li>
+<li><a href="https://stripe.com">stripe.com</a></li>
+<li><a href="https://raycast.com">raycast.com</a></li>
+</ul>
+<hr />
+<h2 id="4">Раздел 4 — Дизайн</h2>
+<blockquote>
+<p><strong>Напоминание:</strong> всё ниже — это <strong>наши пожелания</strong>, не ТЗ. Эти предпочтения сложились во время предыдущих итераций с другим дизайнером. Если вы видите, что что-то можно сделать лучше — предлагайте, мы доверимся вашему профессионализму.</p>
+</blockquote>
+<h3 id="41">4.1 Цветовая гамма</h3>
+<p><strong>Основные цвета:</strong></p>
+<ul>
+<li><strong>Фон:</strong> тёмно-синий (navy) <code>#0B0B22</code>, глубокий <code>#07071A</code> для секций. <strong>Не чисто чёрный.</strong> Тёплый off-white <code>#F5F5FA</code> для светлой версии.</li>
+<li><strong>Акцент бренда:</strong> индиго <code>#6C6CFF</code> (primary), яркий <code>#8888FF</code> (hover).</li>
+<li><strong>Aurora secondary</strong> (только для маркетинговых иллюстраций / лендинга, <strong>не для дашборда</strong>): фиолетовый <code>#B57AFF</code>, розовый <code>#FF7AC9</code>, циан <code>#6EE0FF</code>, золото <code>#FFD27A</code>.</li>
+<li><strong>Семантические:</strong> успех <code>#4ADE80</code>, предупреждение <code>#F5B544</code>, ошибка <code>#FF5C5C</code>.</li>
+</ul>
+<h3 id="42">4.2 Нежелательные цвета</h3>
+<ul>
+<li>❌ Чисто чёрный <code>#000000</code> — слишком резкий</li>
+<li>❌ Чисто белый <code>#FFFFFF</code> для фона — слишком стерильно (используем тёплый off-white)</li>
+<li>❌ Сине-серые slate-тона (Tailwind по умолчанию) — слишком обыденно</li>
+<li>❌ Зелёный / оранжевый / красный как акценты бренда (только семантические значения)</li>
+<li>❌ Сине-фиолетовые AI-градиенты — выглядит дёшево, типичный AI-стартап</li>
+<li>❌ Кричащие неон-glow эффекты (кроме одного focus-glow на главной CTA в hero)</li>
+<li>❌ Цветные иконки (зелёный check + красный cross рядом) — иконки наследуют цвет родителя</li>
+</ul>
+<h3 id="43">4.3 Стиль для сайта</h3>
+<p><strong>Ключевые слова:</strong> премиум, технический, dark-first, дисциплинированный, без воздушности SaaS-стартапов.</p>
+<p><strong>Ближайшие визуальные ориентиры</strong> (для общего понимания направления, не копирование):<br />
+- <a href="https://linear.app">linear.app</a> — основной ориентир по dark-first + типографика + premium<br />
+- <a href="https://vercel.com">vercel.com</a> — типографика, контраст, чёткие границы<br />
+- <a href="https://stripe.com">stripe.com</a> — ясность сложных вещей, документация<br />
+- <a href="https://raycast.com">raycast.com</a> — характер, easter-eggs, премиальная типографика</p>
+<ul>
+<li><strong>Тёмная тема по умолчанию</strong> на лендинге (без переключателя)</li>
+<li><strong>Тёмная тема по умолчанию в дашборде</strong> + опциональный переключатель на светлую (как у Linear / Vercel / Stripe)</li>
+<li><strong>Шрифт display (заголовки):</strong> Instrument Serif italic 400 для эмоциональных акцентов</li>
+<li><strong>Шрифт body / UI:</strong> Inter 400/500/600</li>
+<li><strong>Шрифт mono:</strong> JetBrains Mono для кода / API-ключей / технических подписей</li>
+<li><strong>Кнопки:</strong> pill-формы (полностью круглые края, radius 999px)</li>
+<li><strong>Карточки и контейнеры:</strong> radius 8 / 14 / 20 / 28</li>
+<li><strong>Тени:</strong> мягкие атмосферные, не жёсткие</li>
+<li><strong>Glassmorphism:</strong> допустим <strong>только на лендинге</strong>, <strong>запрещён в дашборде</strong></li>
+<li><strong>Aurora background blobs:</strong> только на лендинге</li>
+<li><strong>Иконки:</strong> Lucide outline, stroke 2, round caps</li>
+<li><strong>Эмодзи:</strong> допустимы только как easter eggs на лендинге (палитра ⌘K, тосты, footer-hint), <strong>никогда</strong> в дашборде / auth / billing / settings</li>
+</ul>
+<p><strong>Тон копирайта:</strong> dry, factual, occasionally witty (в стиле Raycast). Никаких «революционных gateway нового поколения», «бесшовных интеграций». Только конкретика: «12 моделей с одного ключа», «+15% к COGS», «99.5% uptime». Без восклицательных знаков. На «ты» в маркетинге, нейтральные глаголы в дашборде («Создать ключ», не «Создайте»).</p>
+<h3 id="44">4.4 Примеры сайтов</h3>
+<h4 id="_6">✅ Нравится</h4>
+<table>
+<thead>
+<tr>
+<th>Сайт</th>
+<th>Что нравится</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://linear.app">linear.app</a></td>
+<td>Идеал dark-first + минимализм + точность типографики. Premium ощущение без выпендрёжа.</td>
+</tr>
+<tr>
+<td><a href="https://vercel.com">vercel.com</a></td>
+<td>Чистая типографика, строгие границы, документация как образец.</td>
+</tr>
+<tr>
+<td><a href="https://stripe.com">stripe.com</a></td>
+<td>Качество копирайта + ясность сложных вещей в простых словах.</td>
+</tr>
+<tr>
+<td><a href="https://raycast.com">raycast.com</a></td>
+<td>Премиум продукт с характером, играет с типографикой и эмодзи как easter eggs.</td>
+</tr>
+<tr>
+<td><a href="https://openrouter.ai">openrouter.ai</a></td>
+<td>Прямой эталон по продукту, как должен выглядеть AI-gateway.</td>
+</tr>
+</tbody>
+</table>
+<h4 id="_7">❌ Не нравится</h4>
+<table>
+<thead>
+<tr>
+<th>Сайт</th>
+<th>Что НЕ нравится</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://proxyapi.ru">proxyapi.ru</a></td>
+<td>Шаблон 2015 года, скучно, без визуальной идентичности.</td>
+</tr>
+<tr>
+<td><a href="https://vsegpt.ru">vsegpt.ru</a></td>
+<td>Грубые карточки, шрифты по умолчанию, «технарь делал на коленке».</td>
+</tr>
+<tr>
+<td>Большинство <strong>AI-стартапов</strong> на Product Hunt 2024</td>
+<td>Стандартный gradient-фон, glass-карточки, эмодзи в каждом параграфе, маркетинговый английский («cutting-edge», «seamless»).</td>
+</tr>
+<tr>
+<td><a href="https://yandex.cloud">yandex.cloud</a></td>
+<td>Скучный enterprise-look, белый фон, формальный тон, нет характера.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="45">4.5 Какие материалы уже есть</h3>
+<table>
+<thead>
+<tr>
+<th>Материал</th>
+<th>Готовность</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Бренд (название, тон голоса)</td>
+<td>✅ Готово</td>
+</tr>
+<tr>
+<td>Копирайт лендинга (тексты)</td>
+<td>✅ Готово (драфт), перед публикацией нужна юр-вычитка</td>
+</tr>
+<tr>
+<td>Логотип SVG (mark + полный)</td>
+<td>✅ Готово</td>
+</tr>
+<tr>
+<td>Favicon SVG</td>
+<td>✅ Готово</td>
+</tr>
+<tr>
+<td>CSS-токены (цвета, типографика, отступы)</td>
+<td>✅ Готово</td>
+</tr>
+<tr>
+<td>Тексты состояний дашборда (empty / errors / tooltips)</td>
+<td>✅ Готово</td>
+</tr>
+<tr>
+<td>Email-шаблоны (тексты, без вёрстки)</td>
+<td>✅ Готово</td>
+</tr>
+<tr>
+<td>Юр-требования к сайту (footer / cookie / consent)</td>
+<td>✅ Готово (драфт)</td>
+</tr>
+<tr>
+<td>Visual audit конкурентов и эталонов</td>
+<td>✅ Готово</td>
+</tr>
+<tr>
+<td>Фото founder'а</td>
+<td>❌ Нет (будет позже)</td>
+</tr>
+<tr>
+<td>Видео-демо PII-маскинга</td>
+<td>❌ Нет (будет позже)</td>
+</tr>
+<tr>
+<td>Логотипы first-circle клиентов</td>
+<td>❌ Нет (нет клиентов)</td>
+</tr>
+<tr>
+<td>Цитаты-отзывы клиентов</td>
+<td>❌ Нет</td>
+</tr>
+</tbody>
+</table>
+<h3 id="46">4.6 Какой хочется сайт — слова</h3>
+<table>
+<thead>
+<tr>
+<th>Слово</th>
+<th>✅/❌</th>
+<th>Комментарий</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Дорогой</td>
+<td>✅</td>
+<td>Premium-ощущение как у <a href="https://linear.app">linear.app</a> / <a href="https://stripe.com">stripe.com</a>.</td>
+</tr>
+<tr>
+<td>Современный</td>
+<td>✅</td>
+<td>Но не trend-chasing, дисциплинированный.</td>
+</tr>
+<tr>
+<td>Яркий</td>
+<td>❌</td>
+<td>Dark-first, тёмный фон, сдержанные акценты.</td>
+</tr>
+<tr>
+<td>Минималистичный</td>
+<td>✅</td>
+<td>Каждый элемент несёт смысл. Без украшений.</td>
+</tr>
+<tr>
+<td>Строгий</td>
+<td>✅</td>
+<td>Технический, factual, без игривости.</td>
+</tr>
+<tr>
+<td>Агрессивный</td>
+<td>⚠️ Частично</td>
+<td>Только в копирайте (атакует факты конкурентов), не визуально.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Свои слова:</strong> технический, премиум, dry-witty (как у <a href="https://raycast.com">raycast.com</a>), дисциплинированный, инфраструктурный, confident not loud.</p>
+<h3 id="47">4.7 Пожелания и запреты</h3>
+<h4 id="_8">✅ ЗА:</h4>
+<ul>
+<li>Soft glassmorphism (только на лендинге, не в дашборде) — пример: <a href="https://stripe.com">stripe.com</a></li>
+<li>Aurora background blobs (только на лендинге) — пример: <a href="https://vercel.com">vercel.com</a>, <a href="https://linear.app">linear.app</a></li>
+<li>Subtle motion (fade-up по IntersectionObserver, hover-microinteractions 200–300 ms)</li>
+<li>Видео-демо PII-маскинга 60–90 сек как secondary CTA в hero (видео будет позже)</li>
+<li>Стилизованные абстрактные иллюстрации для use cases — пример стиля: <a href="https://linear.app/customers">linear.app/customers</a>, <a href="https://stripe.com/customers">stripe.com/customers</a></li>
+<li>Иконки тарифов (5 штук)</li>
+<li>Box-drawing / ASCII-арт в hero как элемент айдентики (если уместно)</li>
+<li>Code samples с syntax highlighting и copy-button — как у <a href="https://openrouter.ai">openrouter.ai</a>, <a href="https://stripe.com/docs">stripe.com/docs</a></li>
+</ul>
+<h4 id="_9">❌ ПРОТИВ:</h4>
+<ul>
+<li>Крупные фото лиц / стоковые фото</li>
+<li>3D-анимации (Three.js / Spline / WebGL)</li>
+<li>Parallax-скроллинг / scroll-jacking</li>
+<li>Bouncy spring-анимации (типа Apple iOS bounce)</li>
+<li>Infinite-floating элементы (плавающие облачка, ленты)</li>
+<li>Эмодзи в дашборде / auth / billing / settings</li>
+<li>Сине-фиолетовые AI-градиенты</li>
+<li>Glowing neon (кроме focus-state на главной CTA)</li>
+<li>Иллюстрации-маскоты (как Mailchimp обезьянка, Duolingo сова)</li>
+<li>Hand-drawn / sketch-стиль</li>
+<li>Title Case / ALL CAPS в заголовках (только sentence case)</li>
+<li>Восклицательные знаки в маркетинге</li>
+</ul>
+<h3 id="48">4.8 Какие разделы сайта нужны</h3>
+<h4 id="_10">🔵 Лендинг (главная <code>/</code>)</h4>
+<ol>
+<li><strong>Hero</strong> — заголовок + подзаголовок + primary CTA + secondary CTA + 152-ФЗ-warning banner</li>
+<li><strong>Proof bar</strong> — 5 фактов горизонтально (12 моделей / 152-ФЗ / ЮKassa / 524 теста / +15% к COGS)</li>
+<li><strong>Pain section</strong> — «Используете ChatGPT для клиентских данных? Это 152-ФЗ»</li>
+<li><strong>Solution section</strong> — 4-step PII-маскинг flow (главный USP)</li>
+<li><strong>Features</strong> — 8 карточек (12 моделей / smart routing / failover / +15% / документы / ЮKassa / PII / 152-ФЗ)</li>
+<li><strong>Use cases</strong> — 4 сегмента</li>
+<li><strong>Pricing</strong> — 5 тарифов</li>
+<li><strong>FAQ</strong> — 12 вопросов</li>
+<li><strong>CTA-блок</strong> — финальный</li>
+<li><strong>Footer</strong> — навигация, юр-документы, контакты, соц.сети</li>
+</ol>
+<h4 id="_11">🔵 Дополнительные маркетинговые страницы</h4>
+<ul>
+<li><code>/pricing</code> — отдельная подробная страница тарифов</li>
+<li><code>/docs</code> — публичная API-документация</li>
+<li><code>/vs</code> — сравнение с типами сервисов (без брендов конкурентов)</li>
+<li><code>/about</code> — о команде, история</li>
+<li><code>/legal-llm-api</code> — SEO-страница «легальный LLM API в России»</li>
+<li><code>/152fz</code> — отдельная объяснительная страница про 152-ФЗ</li>
+</ul>
+<h4 id="_12">🟢 Личный кабинет (после регистрации)</h4>
+<ul>
+<li><code>/app</code> — Overview: баланс, последние транзакции, quick start</li>
+<li><code>/app/keys</code> — управление API-ключами</li>
+<li><code>/app/usage</code> — графики использования</li>
+<li><code>/app/billing</code> — баланс, история, скачивание закрывающих документов</li>
+<li><code>/app/settings</code> — профиль, тариф, PII toggle, Telegram, уведомления</li>
+</ul>
+<h4 id="_13">🟡 Авторизация</h4>
+<ul>
+<li><code>/auth/login</code></li>
+<li><code>/auth/signup</code></li>
+<li><code>/auth/forgot-password</code></li>
+<li><code>/auth/reset-password</code></li>
+<li><code>/auth/verify-email-pending</code></li>
+<li><code>/auth/verify-email</code> (callback по ссылке из письма)</li>
+</ul>
+<h4 id="_14">🔴 Служебные</h4>
+<ul>
+<li><code>/status</code> — публичный status page (uptime per provider, инциденты)</li>
+<li>404 — страница не найдена</li>
+<li>500 / error — ошибка сервера</li>
+<li><code>/thank-you</code> — после регистрации</li>
+<li><code>/unsubscribe</code> — отписка от рассылок</li>
+</ul>
+<h4 id="_15">⚖️ Юридические страницы</h4>
+<p>Структура страниц нужна сейчас. <strong>Финальные тексты — отдельный разговор позже</strong> (юристом по 152-ФЗ + 38-ФЗ).</p>
+<ul>
+<li><code>/legal/oferta</code> — публичная оферта</li>
+<li><code>/legal/privacy</code> — политика обработки персональных данных</li>
+<li><code>/legal/cookies</code> — cookie policy</li>
+<li><code>/legal/terms</code> — пользовательское соглашение</li>
+<li><code>/legal/dpa</code> — Data Processing Agreement (для Business+)</li>
+</ul>
+</body>
+</html>
